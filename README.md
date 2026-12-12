@@ -15,6 +15,7 @@ For making the custom labeling: (SKIP IF ALREADY EXPORTED THEM FROM LABEL-STUDIO
     3. Put all the python files in the virtual environment and then, in the command terminal, type 'CustomYOLO\Scripts\activate' (Excluding the '')
     4. In the command terminal again, type 'python -m pip install label-studio' after it's done, type 'python -m pip install ultralytics' and wait until it's done
     5. After step 4, type in the command terminal 'label-studio' should open up a localhost website in your browser
+    5.1. If 5 doesn't work, pip in the command terminal type, 'python.exe -m pip uninstall -y sentry-sdk' and then   'python.exe -m pip install --no-cache-dir "sentry-sdk>=2,<3"'
     5. In the label-studio website, signup/login
     6. Click on create project, make the name, description, and import the folder you put the pictures in
     7. Go to labeling setup, pick a template, and click add the new label names then save 
