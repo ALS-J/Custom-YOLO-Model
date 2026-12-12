@@ -33,7 +33,7 @@ For making the custom labeling: (SKIP IF ALREADY EXPORTED THEM FROM LABEL-STUDIO
        
     9. Start labeling/Use tutorial on how to label using label-studio
         
-    10. Once you submitted all the annotations, export them into a 'YOLO with images' format
+    10. Once you submitted all the annotations, export them into a 'YOLO with images' format and rename the exported zip as dataset
 
 
 After the custom labeling:
