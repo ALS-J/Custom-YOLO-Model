@@ -43,5 +43,6 @@ After the custom labeling:
    2. Read the green '#' notes clearly and do as instructed
     
    3. Once done, run then in this order: (Make sure the last file you ran is finished before moving to the next one) YOLOSplitData.py -> CustomYOLOTrain.py -> CustomYOLORun.py
+      Note: You run it using the terminal by typing inside the virtual environment 'python {Name of Virtual Evironment\{Name of file you're trying to run}
     
    4. It should work. Thank you for using my repo.
